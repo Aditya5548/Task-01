@@ -1,0 +1,15 @@
+.main-Container{
+    background-color: beige;
+}
+.Home-Button{
+    background-color: transparent;
+    border: 2px solid blue;
+    border-radius: 20px;
+    font-weight: bold;
+    padding: 10px;
+}
+.Home-Button:hover{
+    background-color: blue;
+    color: white;
+    outline: 2px solid blue;
+}
